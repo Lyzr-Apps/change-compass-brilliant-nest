@@ -1,0 +1,151 @@
+{
+  "agent_name": "Change Coordinator",
+  "agent_id": "6985ed46066953caa6fbe4c7",
+  "agent_purpose": "change_coordination",
+  "description": "Orchestrates change planning workflow and aggregates outputs into a cohesive change plan",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "executive_summary": "string",
+      "change_initiative_overview": {
+        "initiative_name": "string",
+        "scope": "string",
+        "strategic_rationale": "string"
+      },
+      "stakeholder_analysis": {
+        "key_stakeholders": [
+          "string"
+        ],
+        "resistance_patterns": "string"
+      },
+      "communication_strategy": {
+        "message": "string",
+        "channels": [
+          "string"
+        ],
+        "frequency": "string"
+      },
+      "implementation_roadmap": {
+        "phase_1": "string",
+        "phase_2": "string",
+        "phase_3": "string",
+        "phase_4": "string",
+        "model_used": "string"
+      },
+      "alignment_and_risks": {
+        "identified_risks": [
+          "string"
+        ],
+        "risk_mitigation": [
+          "string"
+        ]
+      },
+      "success_metrics_and_learning": {
+        "performance_indicators": [
+          "string"
+        ],
+        "learning_outcomes": [
+          "string"
+        ]
+      },
+      "integrated_recommendations": [
+        "string"
+      ],
+      "next_steps": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "sub_agents_consulted": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "executive_summary": "The change initiative to streamline the company's internal communication processes is poised to significantly improve organizational efficiency and employee satisfaction.",
+      "change_initiative_overview": {
+        "initiative_name": "Internal Communication Optimization",
+        "scope": "Organization-wide",
+        "strategic_rationale": "To improve efficiency in communication and reduce information silos within the company."
+      },
+      "stakeholder_analysis": {
+        "key_stakeholders": [
+          "C-level Executives",
+          "Department Managers",
+          "HR Team",
+          "IT Department",
+          "General Employees"
+        ],
+        "resistance_patterns": "Some resistance expected from middle management due to changes in established communication procedures."
+      },
+      "communication_strategy": {
+        "message": "Enhancing our communication systems is crucial for our growth and employee satisfaction.",
+        "channels": [
+          "Email newsletters",
+          "Town hall meetings",
+          "Internal Chat Groups"
+        ],
+        "frequency": "Bi-weekly updates"
+      },
+      "implementation_roadmap": {
+        "phase_1": "Creating awareness among stakeholders",
+        "phase_2": "Developing training modules",
+        "phase_3": "Implementing changes",
+        "phase_4": "Monitoring and gathering feedback",
+        "model_used": "Kotter's 8-Step Change Model"
+      },
+      "alignment_and_risks": {
+        "identified_risks": [
+          "Potential overload of information",
+          "Misalignment in training focus"
+        ],
+        "risk_mitigation": [
+          "Regular feedback loops",
+          "Cross-department collaboration"
+        ]
+      },
+      "success_metrics_and_learning": {
+        "performance_indicators": [
+          "Reduction in email response time",
+          "Increased usage of internal chat"
+        ],
+        "learning_outcomes": [
+          "Improved understanding of cross-department communication",
+          "Enhanced team collaboration"
+        ]
+      },
+      "integrated_recommendations": [
+        "Engage management early to act as change champions",
+        "Use pilot programs to test communication improvements",
+        "Incorporate feedback early and often to adjust strategies"
+      ],
+      "next_steps": [
+        "Conduct a stakeholder engagement workshop",
+        "Launch the first communication enhancement pilot",
+        "Schedule regular updates with stakeholders"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Change Coordinator",
+      "timestamp": "2023-10-15T10:00:00Z",
+      "sub_agents_consulted": [
+        "Stakeholder Analysis Agent",
+        "Communication Strategy Agent",
+        "Roadmap Builder Agent",
+        "Alignment Check Agent",
+        "Reflection Guide Agent"
+      ]
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T13:35:04.570439",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "raw_text": "The comprehensive change plan for implementing the new CRM system in your sales organization has been successfully created. This plan integrates detailed insights from stakeholder analysis, tailored communication strategies, an implementation roadmap using Kotter's model, risk identification with mitigation strategies, and success metrics for reflection and iterative improvement.\n\n### Key Highlights:\n- **Executive Summary**: The plan aims to enhance customer relationship management and internal efficiencies, addressing critical areas such as data migration, training, and potential resistance from veteran reps.\n- **Stakeholder Analysis**: Identifies key groups, their concerns, and resistance patterns, particularly focusing on veteran reps who may prefer the old system.\n- **Communication Strategy**: Customized messaging to ensure understanding and buy-in from all stakeholders, emphasizing the benefits of the new CRM and the support provided during the transition.\n- **Implementation Roadmap**: Based on Kotter's model, outlining major milestones over a 6-month period to ensure a structured and effective implementation process.\n- **Alignment and Risks**: Identifies potential misalignments and provides strategies for mitigating high-risk areas such as data migration errors and training effectiveness.\n- **Success Metrics and Learning**: Establishes clear metrics for assessing data migration success, training effectiveness, user adoption rates, and handling veteran reps' resistance.\n\n### Recommendations:\n- **Engage veteran reps early in the process and provide them with targeted training and mentorship programs.**\n- **Maintain regular communication and adjust strategies based on ongoing feedback and monitoring efforts.**\n- **Deploy a robust data migration protocol to secure data integrity and trust.**\n\n### Next Steps:\n1. **Establish a CRM implementation steering committee.**\n2. **Initiate the communication plan with all stakeholder groups.**\n3. **Schedule preliminary data audits and outline the migration protocol.**\n4. **Develop detailed training programs for all user groups.**\n5. **Set up a monitoring system for early adoption indicators and feedback.**\n\nYou can access and use the detailed change plan [here](sandbox:/29f846ed-759a-44c4-ac2c-074a86351938). Please feel free to reach out if you need further assistance or modifications!"
+  },
+  "test_passed": false
+}

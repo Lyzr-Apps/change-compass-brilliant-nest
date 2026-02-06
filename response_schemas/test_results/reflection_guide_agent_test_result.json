@@ -1,0 +1,97 @@
+{
+  "agent_name": "Reflection Guide Agent",
+  "agent_id": "6985ed26174878664fcfee9f",
+  "test_message": "Create post-launch reflection prompts for a new performance review system rollout. The change replaced annual reviews with quarterly check-ins. Stakeholders: employees, managers, HR team. Success metrics and learning questions needed.",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-06T13:36:37.570645",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "success_metrics": [
+        {
+          "metric_name": "Employee Engagement",
+          "metric_type": "qualitative",
+          "target": "Increased engagement in quarterly reviews",
+          "measurement_method": "Employee surveys and focus groups",
+          "measurement_frequency": "Quarterly"
+        },
+        {
+          "metric_name": "Review Completion Rate",
+          "metric_type": "quantitative",
+          "target": "100% completion of quarterly check-ins",
+          "measurement_method": "HR system tracking",
+          "measurement_frequency": "Quarterly"
+        },
+        {
+          "metric_name": "Feedback Quality",
+          "metric_type": "qualitative",
+          "target": "Improved quality and usefulness of feedback",
+          "measurement_method": "Manager and employee interviews",
+          "measurement_frequency": "Semi-annually"
+        }
+      ],
+      "reflection_prompts": [
+        {
+          "timing": "30-day",
+          "audience": "employees",
+          "questions": [
+            "How do you feel about the frequency of the new quarterly check-ins?",
+            "What aspects of the check-ins are most beneficial?",
+            "Are there any challenges you have encountered with the new system?"
+          ],
+          "reflection_focus": "Initial impressions and adaptations"
+        },
+        {
+          "timing": "60-day",
+          "audience": "managers",
+          "questions": [
+            "How has the shift to quarterly reviews affected your workload?",
+            "What tools or resources could support you better in conducting check-ins?",
+            "What feedback have you received from your team?"
+          ],
+          "reflection_focus": "Management perspectives and logistical impact"
+        },
+        {
+          "timing": "90-day",
+          "audience": "HR team",
+          "questions": [
+            "What trends are you observing from the collected data on quarterly check-ins?",
+            "How has the feedback from employees and managers influenced your approach?",
+            "What improvements could be made to enhance the system?"
+          ],
+          "reflection_focus": "System evaluation and potential adjustments"
+        }
+      ],
+      "feedback_mechanisms": [
+        {
+          "stakeholder_group": "employees",
+          "method": "Surveys and anonymous suggestion box",
+          "frequency": "Quarterly"
+        },
+        {
+          "stakeholder_group": "managers",
+          "method": "Focus groups and direct feedback sessions",
+          "frequency": "Quarterly"
+        },
+        {
+          "stakeholder_group": "HR team",
+          "method": "Team meetings and feedback aggregation sessions",
+          "frequency": "Monthly"
+        }
+      ],
+      "learning_objectives": [
+        "Understand the impact of increased review frequency on employee performance and morale.",
+        "Identify any gaps or challenges faced by managers in conducting effective reviews.",
+        "Continuously improve the quality and delivery of feedback facilitated by HR."
+      ],
+      "iteration_cycle": "Ongoing evaluation and refinement with scheduled 30-day, 60-day, and 90-day check-ins for continuous improvement."
+    },
+    "metadata": {
+      "agent_name": "Reflection Guide Agent",
+      "timestamp": "2023-11-23T15:30:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"success_metrics\": [\n      {\n        \"metric_name\": \"Employee Engagement\",\n        \"metric_type\": \"qualitative\",\n        \"target\": \"Increased engagement in quarterly reviews\",\n        \"measurement_method\": \"Employee surveys and focus groups\",\n        \"measurement_frequency\": \"Quarterly\"\n      },\n      {\n        \"metric_name\": \"Review Completion Rate\",\n        \"metric_type\": \"quantitative\",\n        \"target\": \"100% completion of quarterly check-ins\",\n        \"measurement_method\": \"HR system tracking\",\n        \"measurement_frequency\": \"Quarterly\"\n      },\n      {\n        \"metric_name\": \"Feedback Quality\",\n        \"metric_type\": \"qualitative\",\n        \"target\": \"Improved quality and usefulness of feedback\",\n        \"measurement_method\": \"Manager and employee interviews\",\n        \"measurement_frequency\": \"Semi-annually\"\n      }\n    ],\n    \"reflection_prompts\": [\n      {\n        \"timing\": \"30-day\",\n        \"audience\": \"employees\",\n        \"questions\": [\n          \"How do you feel about the frequency of the new quarterly check-ins?\",\n          \"What aspects of the check-ins are most beneficial?\",\n          \"Are there any challenges you have encountered with the new system?\"\n        ],\n        \"reflection_focus\": \"Initial impressions and adaptations\"\n      },\n      {\n        \"timing\": \"60-day\",\n        \"audience\": \"managers\",\n        \"questions\": [\n          \"How has the shift to quarterly reviews affected your workload?\",\n          \"What tools or resources could support you better in conducting check-ins?\",\n          \"What feedback have you received from your team?\"\n        ],\n        \"reflection_focus\": \"Management perspectives and logistical impact\"\n      },\n      {\n        \"timing\": \"90-day\",\n        \"audience\": \"HR team\",\n        \"questions\": [\n          \"What trends are you observing from the collected data on quarterly check-ins?\",\n          \"How has the feedback from employees and managers influenced your approach?\",\n          \"What improvements could be made to enhance the system?\"\n        ],\n        \"reflection_focus\": \"System evaluation and potential adjustments\"\n      }\n    ],\n    \"feedback_mechanisms\": [\n      {\n        \"stakeholder_group\": \"employees\",\n        \"method\": \"Surveys and anonymous suggestion box\",\n        \"frequency\": \"Quarterly\"\n      },\n      {\n        \"stakeholder_group\": \"managers\",\n        \"method\": \"Focus groups and direct feedback sessions\",\n        \"frequency\": \"Quarterly\"\n      },\n      {\n        \"stakeholder_group\": \"HR team\",\n        \"method\": \"Team meetings and feedback aggregation sessions\",\n        \"frequency\": \"Monthly\"\n      }\n    ],\n    \"learning_objectives\": [\n      \"Understand the impact of increased review frequency on employee performance and morale.\",\n      \"Identify any gaps or challenges faced by managers in conducting effective reviews.\",\n      \"Continuously improve the quality and delivery of feedback facilitated by HR.\"\n    ],\n    \"iteration_cycle\": \"Ongoing evaluation and refinement with scheduled 30-day, 60-day, and 90-day check-ins for continuous improvement.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Reflection Guide Agent\",\n    \"timestamp\": \"2023-11-23T15:30:00Z\"\n  }\n}"
+}

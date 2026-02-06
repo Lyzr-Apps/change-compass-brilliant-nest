@@ -1,0 +1,191 @@
+{
+  "agent_name": "Roadmap Builder Agent",
+  "agent_id": "6985ecf42f25e125ce1d33be",
+  "test_message": "Build a change roadmap for restructuring a marketing department from functional teams to cross-functional pods. Timeline: 4 months. Current state: 3 separate teams (content, design, growth). Future state: 4 product-aligned pods. Key milestones needed.",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-06T13:36:02.835693",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "roadmap_stages": [
+        {
+          "stage_number": "1",
+          "stage_name": "Create Urgency",
+          "kotter_step": "Create Urgency",
+          "duration": "2 weeks",
+          "key_activities": [
+            "Conduct a department-wide meeting to discuss current challenges and the benefits of transitioning to cross-functional pods",
+            "Communicate the vision and urgency of change through emails and internal portals"
+          ],
+          "milestones": [
+            "All team members aware of the need for change"
+          ],
+          "success_criteria": [
+            "90% of department employees understand the need for change"
+          ],
+          "dependencies": [],
+          "critical_path": true
+        },
+        {
+          "stage_number": "2",
+          "stage_name": "Build Guiding Coalition",
+          "kotter_step": "Build Guiding Coalition",
+          "duration": "2 weeks",
+          "key_activities": [
+            "Identify and assemble a leadership team from each functional group",
+            "Assign clear roles and responsibilities within the coalition"
+          ],
+          "milestones": [
+            "Guiding coalition established and operational"
+          ],
+          "success_criteria": [
+            "Guiding coalition meets weekly and participates in planning"
+          ],
+          "dependencies": [
+            "Stage 1 completion"
+          ],
+          "critical_path": false
+        },
+        {
+          "stage_number": "3",
+          "stage_name": "Form Strategic Vision",
+          "kotter_step": "Form Strategic Vision",
+          "duration": "2 weeks",
+          "key_activities": [
+            "Develop a shared vision for the cross-functional pod structure",
+            "Create a detailed plan of action and set objectives for the transition"
+          ],
+          "milestones": [
+            "Vision and action plan documented and approved"
+          ],
+          "success_criteria": [
+            "Vision is clear and aligns with company goals"
+          ],
+          "dependencies": [
+            "Stage 2 completion"
+          ],
+          "critical_path": true
+        },
+        {
+          "stage_number": "4",
+          "stage_name": "Enlist Volunteer Army",
+          "kotter_step": "Enlist Volunteer Army",
+          "duration": "2 weeks",
+          "key_activities": [
+            "Enlist volunteer champions from each team to advocate for the change",
+            "Provide training sessions and workshops"
+          ],
+          "milestones": [
+            "Volunteer champions engaged and trained"
+          ],
+          "success_criteria": [
+            "Strong volunteer participation and engagement"
+          ],
+          "dependencies": [
+            "Stage 3 completion"
+          ],
+          "critical_path": false
+        },
+        {
+          "stage_number": "5",
+          "stage_name": "Enable Action by Removing Barriers",
+          "kotter_step": "Enable Action by Removing Barriers",
+          "duration": "4 weeks",
+          "key_activities": [
+            "Identify potential barriers and resistance points",
+            "Implement solutions to remove obstacles"
+          ],
+          "milestones": [
+            "All major barriers identified and addressed"
+          ],
+          "success_criteria": [
+            "Reduced resistance and smooth initial transition"
+          ],
+          "dependencies": [
+            "Stage 4 completion"
+          ],
+          "critical_path": true
+        },
+        {
+          "stage_number": "6",
+          "stage_name": "Generate Short-term Wins",
+          "kotter_step": "Generate Short-term Wins",
+          "duration": "2 weeks",
+          "key_activities": [
+            "Identify and implement quick wins to showcase benefits of new structure",
+            "Celebrate achievements with the team"
+          ],
+          "milestones": [
+            "Achieved 2-3 visible improvements in team outputs"
+          ],
+          "success_criteria": [
+            "Improved cross-functional collaboration observed"
+          ],
+          "dependencies": [
+            "Stage 5 completion"
+          ],
+          "critical_path": false
+        },
+        {
+          "stage_number": "7",
+          "stage_name": "Sustain Acceleration",
+          "kotter_step": "Sustain Acceleration",
+          "duration": "4 weeks",
+          "key_activities": [
+            "Analyze feedback and refine pod processes",
+            "Continual support and resources for ongoing changes"
+          ],
+          "milestones": [
+            "Improved processes implemented across pods"
+          ],
+          "success_criteria": [
+            "Consistent productivity and efficiency gains recorded"
+          ],
+          "dependencies": [
+            "Stage 6 completion"
+          ],
+          "critical_path": true
+        },
+        {
+          "stage_number": "8",
+          "stage_name": "Institute Change",
+          "kotter_step": "Institute Change",
+          "duration": "4 weeks",
+          "key_activities": [
+            "Establish new norms and practices",
+            "Embed cultural changes in hiring and onboarding"
+          ],
+          "milestones": [
+            "Cross-functional pod structure fully functional and integrated"
+          ],
+          "success_criteria": [
+            "New structure and practices are the norm"
+          ],
+          "dependencies": [
+            "Stage 7 completion"
+          ],
+          "critical_path": true
+        }
+      ],
+      "total_timeline": "4 months",
+      "critical_milestones": [
+        "All team members aware of the need for change",
+        "Vision and action plan documented and approved",
+        "Guiding coalition established and operational",
+        "Cross-functional pod structure fully functional and integrated"
+      ],
+      "risk_mitigation": [
+        "Conduct regular reviews to address resistance",
+        "Maintain open communication channels for feedback",
+        "Provide additional support and training as necessary"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Roadmap Builder Agent",
+      "timestamp": "2023-10-01T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"roadmap_stages\": [\n      {\n        \"stage_number\": \"1\",\n        \"stage_name\": \"Create Urgency\",\n        \"kotter_step\": \"Create Urgency\",\n        \"duration\": \"2 weeks\",\n        \"key_activities\": [\n          \"Conduct a department-wide meeting to discuss current challenges and the benefits of transitioning to cross-functional pods\",\n          \"Communicate the vision and urgency of change through emails and internal portals\"\n        ],\n        \"milestones\": [\n          \"All team members aware of the need for change\"\n        ],\n        \"success_criteria\": [\n          \"90% of department employees understand the need for change\"\n        ],\n        \"dependencies\": [],\n        \"critical_path\": true\n      },\n      {\n        \"stage_number\": \"2\",\n        \"stage_name\": \"Build Guiding Coalition\",\n        \"kotter_step\": \"Build Guiding Coalition\",\n        \"duration\": \"2 weeks\",\n        \"key_activities\": [\n          \"Identify and assemble a leadership team from each functional group\",\n          \"Assign clear roles and responsibilities within the coalition\"\n        ],\n        \"milestones\": [\n          \"Guiding coalition established and operational\"\n        ],\n        \"success_criteria\": [\n          \"Guiding coalition meets weekly and participates in planning\"\n        ],\n        \"dependencies\": [\n          \"Stage 1 completion\"\n        ],\n        \"critical_path\": false\n      },\n      {\n        \"stage_number\": \"3\",\n        \"stage_name\": \"Form Strategic Vision\",\n        \"kotter_step\": \"Form Strategic Vision\",\n        \"duration\": \"2 weeks\",\n        \"key_activities\": [\n          \"Develop a shared vision for the cross-functional pod structure\",\n          \"Create a detailed plan of action and set objectives for the transition\"\n        ],\n        \"milestones\": [\n          \"Vision and action plan documented and approved\"\n        ],\n        \"success_criteria\": [\n          \"Vision is clear and aligns with company goals\"\n        ],\n        \"dependencies\": [\n          \"Stage 2 completion\"\n        ],\n        \"critical_path\": true\n      },\n      {\n        \"stage_number\": \"4\",\n        \"stage_name\": \"Enlist Volunteer Army\",\n        \"kotter_step\": \"Enlist Volunteer Army\",\n        \"duration\": \"2 weeks\",\n        \"key_activities\": [\n          \"Enlist volunteer champions from each team to advocate for the change\",\n          \"Provide training sessions and workshops\"\n        ],\n        \"milestones\": [\n          \"Volunteer champions engaged and trained\"\n        ],\n        \"success_criteria\": [\n          \"Strong volunteer participation and engagement\"\n        ],\n        \"dependencies\": [\n          \"Stage 3 completion\"\n        ],\n        \"critical_path\": false\n      },\n      {\n        \"stage_number\": \"5\",\n        \"stage_name\": \"Enable Action by Removing Barriers\",\n        \"kotter_step\": \"Enable Action by Removing Barriers\",\n        \"duration\": \"4 weeks\",\n        \"key_activities\": [\n          \"Identify potential barriers and resistance points\",\n          \"Implement solutions to remove obstacles\"\n        ],\n        \"milestones\": [\n          \"All major barriers identified and addressed\"\n        ],\n        \"success_criteria\": [\n          \"Reduced resistance and smooth initial transition\"\n        ],\n        \"dependencies\": [\n          \"Stage 4 completion\"\n        ],\n        \"critical_path\": true\n      },\n      {\n        \"stage_number\": \"6\",\n        \"stage_name\": \"Generate Short-term Wins\",\n        \"kotter_step\": \"Generate Short-term Wins\",\n        \"duration\": \"2 weeks\",\n        \"key_activities\": [\n          \"Identify and implement quick wins to showcase benefits of new structure\",\n          \"Celebrate achievements with the team\"\n        ],\n        \"milestones\": [\n          \"Achieved 2-3 visible improvements in team outputs\"\n        ],\n        \"success_criteria\": [\n          \"Improved cross-functional collaboration observed\"\n        ],\n        \"dependencies\": [\n          \"Stage 5 completion\"\n        ],\n        \"critical_path\": false\n      },\n      {\n        \"stage_number\": \"7\",\n        \"stage_name\": \"Sustain Acceleration\",\n        \"kotter_step\": \"Sustain Acceleration\",\n        \"duration\": \"4 weeks\",\n        \"key_activities\": [\n          \"Analyze feedback and refine pod processes\",\n          \"Continual support and resources for ongoing changes\"\n        ],\n        \"milestones\": [\n          \"Improved processes implemented across pods\"\n        ],\n        \"success_criteria\": [\n          \"Consistent productivity and efficiency gains recorded\"\n        ],\n        \"dependencies\": [\n          \"Stage 6 completion\"\n        ],\n        \"critical_path\": true\n      },\n      {\n        \"stage_number\": \"8\",\n        \"stage_name\": \"Institute Change\",\n        \"kotter_step\": \"Institute Change\",\n        \"duration\": \"4 weeks\",\n        \"key_activities\": [\n          \"Establish new norms and practices\",\n          \"Embed cultural changes in hiring and onboarding\"\n        ],\n        \"milestones\": [\n          \"Cross-functional pod structure fully functional and integrated\"\n        ],\n        \"success_criteria\": [\n          \"New structure and practices are the norm\"\n        ],\n        \"dependencies\": [\n          \"Stage 7 completion\"\n        ],\n        \"critical_path\": true\n      }\n    ],\n    \"total_timeline\": \"4 months\",\n    \"critical_milestones\": [\n      \"All team members aware of the need for change\",\n      \"Vision and action plan documented and approved\",\n      \"Guiding coalition established and operational\",\n      \"Cross-functional pod structure fully functional and integrated\"\n    ],\n    \"risk_mitigation\": [\n      \"Conduct regular reviews to address resistance\",\n      \"Maintain open communication channels for feedback\",\n      \"Provide additional support and training as necessary\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Roadmap Builder Agent\",\n    \"timestamp\": \"2023-10-01T12:00:00Z\"\n  }\n}"
+}

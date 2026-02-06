@@ -1,0 +1,116 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Change Context Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "change_coordinator",
+      "type": "Agent",
+      "label": "Change Coordinator Manager",
+      "nodeCategory": "agent",
+      "agent_id": "6985ed46066953caa6fbe4c7",
+      "agent_name": "Change Coordinator",
+      "agent_type": "manager"
+    },
+    {
+      "id": "stakeholder_agent",
+      "type": "Agent",
+      "label": "Stakeholder Analysis Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985ecb766b6286f07637d63",
+      "agent_name": "Stakeholder Analysis Agent",
+      "agent_type": "sub_agent"
+    },
+    {
+      "id": "communication_agent",
+      "type": "Agent",
+      "label": "Communication Strategy Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985ecd533b95e84ec5da435",
+      "agent_name": "Communication Strategy Agent",
+      "agent_type": "sub_agent"
+    },
+    {
+      "id": "roadmap_agent",
+      "type": "Agent",
+      "label": "Roadmap Builder Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985ecf42f25e125ce1d33be",
+      "agent_name": "Roadmap Builder Agent",
+      "agent_type": "sub_agent"
+    },
+    {
+      "id": "alignment_agent",
+      "type": "Agent",
+      "label": "Alignment Check Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985ed0d2f25e125ce1d33c0",
+      "agent_name": "Alignment Check Agent",
+      "agent_type": "sub_agent"
+    },
+    {
+      "id": "reflection_agent",
+      "type": "Agent",
+      "label": "Reflection Guide Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985ed26174878664fcfee9f",
+      "agent_name": "Reflection Guide Agent",
+      "agent_type": "sub_agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Complete Change Plan",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "change_coordinator"
+    },
+    {
+      "source": "change_coordinator",
+      "target": "stakeholder_agent"
+    },
+    {
+      "source": "change_coordinator",
+      "target": "communication_agent"
+    },
+    {
+      "source": "change_coordinator",
+      "target": "roadmap_agent"
+    },
+    {
+      "source": "change_coordinator",
+      "target": "alignment_agent"
+    },
+    {
+      "source": "change_coordinator",
+      "target": "reflection_agent"
+    },
+    {
+      "source": "stakeholder_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "communication_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "roadmap_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "alignment_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "reflection_agent",
+      "target": "output_node"
+    }
+  ]
+}

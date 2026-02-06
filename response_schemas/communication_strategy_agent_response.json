@@ -1,0 +1,229 @@
+{
+  "agent_name": "Communication Strategy Agent",
+  "agent_id": "6985ecd533b95e84ec5da435",
+  "agent_purpose": "communication_strategy",
+  "description": "Creates tailored messaging for stakeholder groups with tone guidance and channel recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "communication_strategies": [
+        {
+          "stakeholder_group": "string",
+          "key_messages": [
+            "string"
+          ],
+          "tone": "string",
+          "recommended_channels": [
+            "string"
+          ],
+          "timing": "string",
+          "frequency": "string",
+          "messengers": [
+            "string"
+          ],
+          "example_message": "string"
+        }
+      ],
+      "overall_narrative": "string",
+      "communication_principles": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "communication_strategies": [
+        {
+          "stakeholder_group": "remote workers",
+          "key_messages": [
+            "Addressing your travel concerns is our priority. We are considering flexible travel arrangements.",
+            "Remote work policies will be evaluated to accommodate new office locations effectively."
+          ],
+          "tone": "reassuring and transparent",
+          "recommended_channels": [
+            "email",
+            "virtual town halls"
+          ],
+          "timing": "Initial communication before the move plans are finalized",
+          "frequency": "Monthly updates and Q&A sessions",
+          "messengers": [
+            "Human Resources",
+            "Team Leaders"
+          ],
+          "example_message": "Dear Team, we understand that the upcoming office relocation may raise concerns about travel requirements. Please rest assured, we are committed to exploring flexible solutions to meet your needs."
+        },
+        {
+          "stakeholder_group": "on-site staff",
+          "key_messages": [
+            "We recognize concerns around commuting changes and are exploring transport support options.",
+            "Your feedback on potential commuting challenges is invaluable."
+          ],
+          "tone": "empathetic and supportive",
+          "recommended_channels": [
+            "in-person meetings",
+            "surveys"
+          ],
+          "timing": "Pre-relocation and ongoing during transition",
+          "frequency": "Bi-weekly as move progresses",
+          "messengers": [
+            "Facilities Manager",
+            "HR Representatives"
+          ],
+          "example_message": "Hello, we understand the forthcoming move may impact your daily commute. We are working on solutions to ensure a smooth transition and would appreciate your input at this stage."
+        },
+        {
+          "stakeholder_group": "facilities team",
+          "key_messages": [
+            "Effective logistics management is critical to the success of the relocation.",
+            "Your expertise is crucial, and we value your role in this transition."
+          ],
+          "tone": "empowering and collaborative",
+          "recommended_channels": [
+            "workshops",
+            "project management tools"
+          ],
+          "timing": "Continuous updates throughout the planning process",
+          "frequency": "Weekly coordination sessions",
+          "messengers": [
+            "Project Managers",
+            "Senior Operations Leadership"
+          ],
+          "example_message": "Team, your skills play a crucial part in ensuring a successful move. We appreciate your dedication and look forward to collaborative planning sessions where we can develop detailed logistics strategies."
+        },
+        {
+          "stakeholder_group": "executive leadership",
+          "key_messages": [
+            "The relocation is aligned with cost-saving strategies and long-term productivity goals.",
+            "We aim to maintain top performance levels throughout the transition."
+          ],
+          "tone": "strategic and concise",
+          "recommended_channels": [
+            "executive briefings",
+            "reports"
+          ],
+          "timing": "Commencing at the strategic planning phase",
+          "frequency": "Quarterly reports and as key milestones are reached",
+          "messengers": [
+            "Chief Operating Officer",
+            "Finance Director"
+          ],
+          "example_message": "Dear Executives, the forthcoming relocation is critical to achieving our cost and productivity targets. Please find attached a detailed analysis supporting these strategic benefits."
+        }
+      ],
+      "overall_narrative": "Our office relocation is an opportunity to enhance our work environment and drive long-term benefits. We are committed to transparent communication and addressing the unique needs of each stakeholder group to ensure a smooth transition.",
+      "communication_principles": [
+        "Transparency: Be open about updates and challenges.",
+        "Empathy: Understand and address the concerns of each group.",
+        "Engagement: Actively seek and incorporate feedback.",
+        "Strategic Alignment: Align messages with organizational goals."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Communication Strategy Agent",
+      "timestamp": "ISO_timestamp"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T13:35:41.584214",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "communication_strategies": [
+        {
+          "stakeholder_group": "remote workers",
+          "key_messages": [
+            "Addressing your travel concerns is our priority. We are considering flexible travel arrangements.",
+            "Remote work policies will be evaluated to accommodate new office locations effectively."
+          ],
+          "tone": "reassuring and transparent",
+          "recommended_channels": [
+            "email",
+            "virtual town halls"
+          ],
+          "timing": "Initial communication before the move plans are finalized",
+          "frequency": "Monthly updates and Q&A sessions",
+          "messengers": [
+            "Human Resources",
+            "Team Leaders"
+          ],
+          "example_message": "Dear Team, we understand that the upcoming office relocation may raise concerns about travel requirements. Please rest assured, we are committed to exploring flexible solutions to meet your needs."
+        },
+        {
+          "stakeholder_group": "on-site staff",
+          "key_messages": [
+            "We recognize concerns around commuting changes and are exploring transport support options.",
+            "Your feedback on potential commuting challenges is invaluable."
+          ],
+          "tone": "empathetic and supportive",
+          "recommended_channels": [
+            "in-person meetings",
+            "surveys"
+          ],
+          "timing": "Pre-relocation and ongoing during transition",
+          "frequency": "Bi-weekly as move progresses",
+          "messengers": [
+            "Facilities Manager",
+            "HR Representatives"
+          ],
+          "example_message": "Hello, we understand the forthcoming move may impact your daily commute. We are working on solutions to ensure a smooth transition and would appreciate your input at this stage."
+        },
+        {
+          "stakeholder_group": "facilities team",
+          "key_messages": [
+            "Effective logistics management is critical to the success of the relocation.",
+            "Your expertise is crucial, and we value your role in this transition."
+          ],
+          "tone": "empowering and collaborative",
+          "recommended_channels": [
+            "workshops",
+            "project management tools"
+          ],
+          "timing": "Continuous updates throughout the planning process",
+          "frequency": "Weekly coordination sessions",
+          "messengers": [
+            "Project Managers",
+            "Senior Operations Leadership"
+          ],
+          "example_message": "Team, your skills play a crucial part in ensuring a successful move. We appreciate your dedication and look forward to collaborative planning sessions where we can develop detailed logistics strategies."
+        },
+        {
+          "stakeholder_group": "executive leadership",
+          "key_messages": [
+            "The relocation is aligned with cost-saving strategies and long-term productivity goals.",
+            "We aim to maintain top performance levels throughout the transition."
+          ],
+          "tone": "strategic and concise",
+          "recommended_channels": [
+            "executive briefings",
+            "reports"
+          ],
+          "timing": "Commencing at the strategic planning phase",
+          "frequency": "Quarterly reports and as key milestones are reached",
+          "messengers": [
+            "Chief Operating Officer",
+            "Finance Director"
+          ],
+          "example_message": "Dear Executives, the forthcoming relocation is critical to achieving our cost and productivity targets. Please find attached a detailed analysis supporting these strategic benefits."
+        }
+      ],
+      "overall_narrative": "Our office relocation is an opportunity to enhance our work environment and drive long-term benefits. We are committed to transparent communication and addressing the unique needs of each stakeholder group to ensure a smooth transition.",
+      "communication_principles": [
+        "Transparency: Be open about updates and challenges.",
+        "Empathy: Understand and address the concerns of each group.",
+        "Engagement: Actively seek and incorporate feedback.",
+        "Strategic Alignment: Align messages with organizational goals."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Communication Strategy Agent",
+      "timestamp": "ISO_timestamp"
+    }
+  },
+  "test_passed": true
+}

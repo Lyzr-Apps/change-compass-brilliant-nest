@@ -1,0 +1,72 @@
+{
+  "workflow_name": "Change Navigator",
+  "created_at": "2026-02-06T00:00:00.000Z",
+  "agents": {
+    "change_coordinator": {
+      "agent_id": "6985ed46066953caa6fbe4c7",
+      "name": "Change Coordinator",
+      "type": "manager",
+      "description": "Orchestrates the change planning workflow, routes context to specialized agents, and aggregates outputs into a cohesive change plan with clear narrative flow",
+      "node_id": "change_coordinator"
+    },
+    "stakeholder_agent": {
+      "agent_id": "6985ecb766b6286f07637d63",
+      "name": "Stakeholder Analysis Agent",
+      "type": "sub_agent",
+      "description": "Maps 5+ stakeholder groups, analyzes impact levels, identifies resistance patterns, and surfaces emotional/political dynamics using ADKAR and Bridges frameworks",
+      "node_id": "stakeholder_agent",
+      "has_knowledge_base": true,
+      "rag_id": "6985ec9b60cd1fd2d988da2f"
+    },
+    "communication_agent": {
+      "agent_id": "6985ecd533b95e84ec5da435",
+      "name": "Communication Strategy Agent",
+      "type": "sub_agent",
+      "description": "Creates tailored messaging for each stakeholder group considering their concerns, motivations, and communication preferences, with tone guidance",
+      "node_id": "communication_agent",
+      "has_knowledge_base": true,
+      "rag_id": "6985ec9b60cd1fd2d988da2f"
+    },
+    "roadmap_agent": {
+      "agent_id": "6985ecf42f25e125ce1d33be",
+      "name": "Roadmap Builder Agent",
+      "type": "sub_agent",
+      "description": "Sequences change activities into realistic stages with milestones, dependencies, and timing recommendations based on Kotter's 8-step model",
+      "node_id": "roadmap_agent",
+      "has_knowledge_base": true,
+      "rag_id": "6985ec9b60cd1fd2d988da2f"
+    },
+    "alignment_agent": {
+      "agent_id": "6985ed0d2f25e125ce1d33c0",
+      "name": "Alignment Check Agent",
+      "type": "sub_agent",
+      "description": "Identifies potential misalignment points, creates verification questions for each stage, and flags risks that could derail the initiative",
+      "node_id": "alignment_agent",
+      "has_knowledge_base": true,
+      "rag_id": "6985ec9b60cd1fd2d988da2f"
+    },
+    "reflection_agent": {
+      "agent_id": "6985ed26174878664fcfee9f",
+      "name": "Reflection Guide Agent",
+      "type": "sub_agent",
+      "description": "Prepares post-launch learning prompts, success metrics, and iteration questions to enable continuous improvement",
+      "node_id": "reflection_agent",
+      "has_knowledge_base": true,
+      "rag_id": "6985ec9b60cd1fd2d988da2f"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "6985ec9b60cd1fd2d988da2f",
+    "rag_name": "changemanagementframeworksc7bl",
+    "name": "Change Management Frameworks",
+    "description": "Change management frameworks including Kotter's 8-Step Model, ADKAR, and Bridges Transition Model for organizational change planning"
+  },
+  "manager_agent_id": "6985ed46066953caa6fbe4c7",
+  "sub_agent_ids": [
+    "6985ecb766b6286f07637d63",
+    "6985ecd533b95e84ec5da435",
+    "6985ecf42f25e125ce1d33be",
+    "6985ed0d2f25e125ce1d33c0",
+    "6985ed26174878664fcfee9f"
+  ]
+}

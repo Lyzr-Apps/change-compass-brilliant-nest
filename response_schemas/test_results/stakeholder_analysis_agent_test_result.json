@@ -1,0 +1,126 @@
+{
+  "agent_name": "Stakeholder Analysis Agent",
+  "agent_id": "6985ecb766b6286f07637d63",
+  "test_message": "Analyze stakeholders for a digital transformation initiative at a 500-person manufacturing company. The change involves moving from paper-based processes to a cloud-based ERP system. Key groups: shop floor workers, supervisors, IT team, finance department, and executive leadership.",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-06T13:35:20.705707",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "stakeholder_groups": [
+        {
+          "group_name": "Shop Floor Workers",
+          "impact_level": "high",
+          "size": "large",
+          "resistance_level": "medium",
+          "emotional_dynamics": "uncertainty, fear",
+          "political_considerations": "Limited influence over decision-making",
+          "adkar_readiness": {
+            "awareness": "low",
+            "desire": "medium",
+            "knowledge": "low",
+            "ability": "low",
+            "reinforcement": "high"
+          },
+          "bridges_stage": "endings",
+          "key_concerns": [
+            "Job security",
+            "Skill gap"
+          ]
+        },
+        {
+          "group_name": "Supervisors",
+          "impact_level": "medium",
+          "size": "medium",
+          "resistance_level": "low",
+          "emotional_dynamics": "cautious optimism",
+          "political_considerations": "Moderate influence over operations",
+          "adkar_readiness": {
+            "awareness": "medium",
+            "desire": "high",
+            "knowledge": "medium",
+            "ability": "medium",
+            "reinforcement": "high"
+          },
+          "bridges_stage": "neutral_zone",
+          "key_concerns": [
+            "Process efficiency",
+            "Team productivity"
+          ]
+        },
+        {
+          "group_name": "IT Team",
+          "impact_level": "high",
+          "size": "small",
+          "resistance_level": "low",
+          "emotional_dynamics": "excitement",
+          "political_considerations": "High technical influence",
+          "adkar_readiness": {
+            "awareness": "high",
+            "desire": "high",
+            "knowledge": "high",
+            "ability": "medium",
+            "reinforcement": "medium"
+          },
+          "bridges_stage": "new_beginnings",
+          "key_concerns": [
+            "System integration",
+            "User support"
+          ]
+        },
+        {
+          "group_name": "Finance Department",
+          "impact_level": "medium",
+          "size": "medium",
+          "resistance_level": "medium",
+          "emotional_dynamics": "uncertainty",
+          "political_considerations": "Strong interest in financial reporting",
+          "adkar_readiness": {
+            "awareness": "medium",
+            "desire": "low",
+            "knowledge": "medium",
+            "ability": "medium",
+            "reinforcement": "high"
+          },
+          "bridges_stage": "neutral_zone",
+          "key_concerns": [
+            "Accurate financial data",
+            "Compliance"
+          ]
+        },
+        {
+          "group_name": "Executive Leadership",
+          "impact_level": "high",
+          "size": "small",
+          "resistance_level": "low",
+          "emotional_dynamics": "excitement, pressure",
+          "political_considerations": "High decision-making authority",
+          "adkar_readiness": {
+            "awareness": "high",
+            "desire": "high",
+            "knowledge": "medium",
+            "ability": "high",
+            "reinforcement": "medium"
+          },
+          "bridges_stage": "new_beginnings",
+          "key_concerns": [
+            "Strategic alignment",
+            "ROI"
+          ]
+        }
+      ],
+      "overall_resistance_assessment": "Overall, resistance is manageable with targeted interventions, especially focusing on shop floor workers.",
+      "critical_influencers": [
+        "Executive Leadership",
+        "IT Team"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Stakeholder Analysis Agent",
+      "timestamp": "2023-11-23T10:02:30Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"stakeholder_groups\": [\n      {\n        \"group_name\": \"Shop Floor Workers\",\n        \"impact_level\": \"high\",\n        \"size\": \"large\",\n        \"resistance_level\": \"medium\",\n        \"emotional_dynamics\": \"uncertainty, fear\",\n        \"political_considerations\": \"Limited influence over decision-making\",\n        \"adkar_readiness\": {\n          \"awareness\": \"low\",\n          \"desire\": \"medium\",\n          \"knowledge\": \"low\",\n          \"ability\": \"low\",\n          \"reinforcement\": \"high\"\n        },\n        \"bridges_stage\": \"endings\",\n        \"key_concerns\": [\"Job security\", \"Skill gap\"]\n      },\n      {\n        \"group_name\": \"Supervisors\",\n        \"impact_level\": \"medium\",\n        \"size\": \"medium\",\n        \"resistance_level\": \"low\",\n        \"emotional_dynamics\": \"cautious optimism\",\n        \"political_considerations\": \"Moderate influence over operations\",\n        \"adkar_readiness\": {\n          \"awareness\": \"medium\",\n          \"desire\": \"high\",\n          \"knowledge\": \"medium\",\n          \"ability\": \"medium\",\n          \"reinforcement\": \"high\"\n        },\n        \"bridges_stage\": \"neutral_zone\",\n        \"key_concerns\": [\"Process efficiency\", \"Team productivity\"]\n      },\n      {\n        \"group_name\": \"IT Team\",\n        \"impact_level\": \"high\",\n        \"size\": \"small\",\n        \"resistance_level\": \"low\",\n        \"emotional_dynamics\": \"excitement\",\n        \"political_considerations\": \"High technical influence\",\n        \"adkar_readiness\": {\n          \"awareness\": \"high\",\n          \"desire\": \"high\",\n          \"knowledge\": \"high\",\n          \"ability\": \"medium\",\n          \"reinforcement\": \"medium\"\n        },\n        \"bridges_stage\": \"new_beginnings\",\n        \"key_concerns\": [\"System integration\", \"User support\"]\n      },\n      {\n        \"group_name\": \"Finance Department\",\n        \"impact_level\": \"medium\",\n        \"size\": \"medium\",\n        \"resistance_level\": \"medium\",\n        \"emotional_dynamics\": \"uncertainty\",\n        \"political_considerations\": \"Strong interest in financial reporting\",\n        \"adkar_readiness\": {\n          \"awareness\": \"medium\",\n          \"desire\": \"low\",\n          \"knowledge\": \"medium\",\n          \"ability\": \"medium\",\n          \"reinforcement\": \"high\"\n        },\n        \"bridges_stage\": \"neutral_zone\",\n        \"key_concerns\": [\"Accurate financial data\", \"Compliance\"]\n      },\n      {\n        \"group_name\": \"Executive Leadership\",\n        \"impact_level\": \"high\",\n        \"size\": \"small\",\n        \"resistance_level\": \"low\",\n        \"emotional_dynamics\": \"excitement, pressure\",\n        \"political_considerations\": \"High decision-making authority\",\n        \"adkar_readiness\": {\n          \"awareness\": \"high\",\n          \"desire\": \"high\",\n          \"knowledge\": \"medium\",\n          \"ability\": \"high\",\n          \"reinforcement\": \"medium\"\n        },\n        \"bridges_stage\": \"new_beginnings\",\n        \"key_concerns\": [\"Strategic alignment\", \"ROI\"]\n      }\n    ],\n    \"overall_resistance_assessment\": \"Overall, resistance is manageable with targeted interventions, especially focusing on shop floor workers.\",\n    \"critical_influencers\": [\"Executive Leadership\", \"IT Team\"]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Stakeholder Analysis Agent\",\n    \"timestamp\": \"2023-11-23T10:02:30Z\"\n  }\n}"
+}
